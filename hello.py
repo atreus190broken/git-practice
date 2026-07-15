@@ -1,2 +1,2 @@
 print("Hello, Git!")
-x= input("")
+print("I am learning Git!")
